@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giovanni Martins — Desenvolvedor de software</title>
+  <meta name="description" content="Giovanni Martins, desenvolvedor Ruby on Rails: produtos pessoais (CTCON, ALLTECH), sistemas da Dunnas e da Prefeitura de Mossoró.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Giovanni Martins — Portfólio">
+  <meta property="og:description" content="Desenvolvedor Ruby on Rails. Produtos pessoais e sistemas públicos.">
+  <meta property="og:image" content="assets/img/giovanni.webp?v=19">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='23' font-family='monospace' font-weight='700' font-size='20' text-anchor='middle' fill='%23ff3b2f'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=19">
+</head>
+<body>
+  <header class="top">
+    <div class="container top__in">
+      <a class="top__name" href="#topo"><span class="top__mark">&lt;/&gt;</span>Giovanni Martins</a>
+      <nav aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#historia">Trajetória</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#tecnologias">Tecnologias</a>
+      </nav>
+      <a class="btn btn--line top__cta" href="#redes">Falar comigo</a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero" id="inicio">
+      <div class="container hero__in">
+        <div class="hero__copy">
+          <p class="hero__kicker">// olá, eu sou Giovanni Martins</p>
+          <h1>Desenvolvedor de software e <i>Tech Lead</i></h1>
+          <p class="hero__text">Do interior do Rio Grande do Norte para sistemas usados por uma cidade inteira. Ruby on Rails, produtos próprios e um time de mais de 10 pessoas.</p>
+          <div class="hero__cta"><a class="btn btn--accent" href="#projetos">Ver projetos</a><a class="btn btn--line" href="#redes">Falar comigo</a></div>
+        </div>
+        <figure class="hero__avatar">
+          <img src="assets/img/giovanni.webp?v=19" alt="Giovanni Martins" width="1720" height="1720">
+        </figure>
+      </div>
+      <ul class="container hero__stack" aria-label="Tecnologias principais">
+        <li>Ruby on Rails</li><li>PostgreSQL</li><li>Redis</li><li>Sidekiq</li><li>Docker</li><li>JavaScript</li>
+      </ul>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Sobre <i>mim</i></h2>
+        </div>
+        <div class="about">
+          <div class="about__tag reveal">
+            <span>&lt;p&gt;</span>
+            <p>Nordestino de Mossoró, apaixonado por tecnologia e por software que resolve problema de verdade.</p>
+            <span>&lt;/p&gt;</span>
+          </div>
+          <div class="about__body reveal">
+            <p>Sou de Mossoró, no Rio Grande do Norte. Desde sempre fui fascinado por tecnologia, e transformei essa admiração em trabalho: sou desenvolvedor de software desde os 18 anos e hoje, aos <span data-age>23</span>, sou formado em Análise e Desenvolvimento de Sistemas, com passagem por áreas bem diferentes, de gestão de saúde e plataformas educacionais a ERPs.</p>
+            <p>Levo na trajetória o DNA do nordestino: fazer bem feito com o que se tem, não temer o desafio e ter a persistência de quem aprende na prática. Dos sistemas de empresa aos serviços públicos usados por toda a cidade, e aos produtos que criei do zero, como o <a href="#ctcon">CTCON</a> e o <a href="#alltech">ALLTECH</a>, aprendi que bom software resolve o problema de quem usa, com código limpo e feito para durar.</p>
+            <ul class="checks">
+              <li>Formado em Análise e Desenvolvimento de Sistemas</li>
+              <li>Tech Lead na Prefeitura de Mossoró, com equipe de mais de 10 pessoas</li>
+              <li>Experiência em saúde, educação, serviços públicos e ERPs</li>
+              <li><span data-fact="projects">19</span> principais projetos neste portfólio</li>
+            </ul>
+            <a class="btn btn--line btn--sm" href="https://www.linkedin.com/in/giovannimartins084/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
+          </div>  
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="section" id="historia">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Minha <i>trajetória</i></h2>
+          <p>Onde comecei e onde estou hoje</p>
+        </div>
+        <ol class="story">
+          <li class="story__item reveal">
+            <div class="story__when mono">Dunnas<br>2022 → 2025</div>
+            <div class="story__what">
+              <h3>Sistemas para rastreamento e saúde</h3>
+              <p>Na Dunnas trabalhei em produtos que ficam no ar o dia inteiro, como o <a class="ul" href="#svl">SVL Rastreamento</a>, de proteção e rastreamento veicular, e o <a class="ul" href="#softmedical">SoftMedical</a>, de gestão hospitalar. Fui responsável por arquitetar e desenvolver funcionalidades críticas para esses sistemas. Fui coordenado no hospital maternidade almeida castro, onde funcionava o <a class="ul" href="#softmedical">SoftMedical</a>. Desenvolvi módulos de nutrição, ficha de internamento, ficha de atendimento e muitas outras funcionalidades que vão da entrada até a saída dos pacientes.</p>
+            </div>
+          </li>
+          <li class="story__item reveal">
+            <div class="story__when mono">Prefeitura de Mossoró<br>2023 → hoje</div>
+            <div class="story__what">
+              <h3>Tech Lead e <i>sistemas públicos</i> em escala de cidade</h3>
+              <p>Na prefeitura atuo como <b>Tech Lead</b> e lidero uma equipe de mais de 10 pessoas, responsável por diversos projetos. Minha responsabilidade é pensar, arquitetar, auxiliar o time e garantir a qualidade das entregas.</p>
+              <p>Além de liderar, coloquei a mão no código e desenvolvi sistemas que a população e os servidores usam de verdade: Diário Oficial, concursos, plano diretor, escola de gestão pública, laudos, credenciamentos e o portal do festival junino. Também criei a gem <a class="ul" href="#keycloak">keycloak_rails</a> para padronizar o login entre os sistemas.</p>
+            </div>
+          </li>
+          <li class="story__item reveal">
+            <div class="story__when mono">Pessoal<br>2026 → hoje</div>
+            <div class="story__what">
+              <h3>Minha própria <i>iniciativa privada</i></h3>
+              <p>Em 2026 abri uma iniciativa privada e coloquei dois produtos no ar, ambos validados e testados no mercado: o <a class="ul" href="#ctcon">CTCON</a>, plataforma de estudos para concursos policiais, e o <a class="ul" href="#alltech">ALLTECH</a>, uma loja virtual de hardware com ERP. Os dois têm checkout, painel administrativo e rotina de produção, e já têm clientes reais usando todos os dias.</p>
+              <ul class="stats">
+                <li><b>+10 mil</b><span>usuários no CTCON</span></li>
+                <li><b>+30 mil</b><span>questões no CTCON</span></li>
+                <li><b>+300</b><span>produtos no ALLTECH</span></li>
+                <li><b>+1.500</b><span>vendas somando CTCON e ALLTECH</span></li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTCON -->
+    <section class="work work--ctcon" id="ctcon">
+      <div class="container">
+        <div class="work__head reveal">
+          <span class="work__num mono">01</span>
+          <h2>CTCON Policial</h2>
+          <span class="work__meta mono">Produto pessoal · 2026</span>
+        </div>
+
+        <div class="panel reveal" data-stage="ctcon">
+          <figure class="macbook">
+            <div class="macbook__lid"><div class="macbook__screen">
+              <img class="shot is-active" src="assets/img/ctcon-dashboard-desktop.webp" alt="Painel do aluno do CTCON" width="1920" height="1200">
+              <img class="shot" src="assets/img/ctcon-questoes-desktop.webp" alt="Banco de questões do CTCON" loading="lazy" width="1920" height="1200">
+            </div></div>
+            <div class="macbook__base"></div>
+          </figure>
+          <figure class="iphone">
+            <div class="iphone__body"><span class="iphone__island"></span>
+              <div class="iphone__screen">
+                <img class="shot is-active" src="assets/img/ctcon-dashboard-mobile.webp" alt="Painel do aluno no celular" loading="lazy" width="700" height="1516">
+                <img class="shot" src="assets/img/ctcon-questoes-mobile.webp" alt="Questão no celular" loading="lazy" width="700" height="1516">
+              </div>
+            </div>
+          </figure>
+        </div>
+        <div class="tabs mono" data-tabs="ctcon" role="tablist" aria-label="Telas do CTCON">
+          <button role="tab" class="is-active" aria-selected="true">Painel do aluno</button>
+          <button role="tab" aria-selected="false">CT Questões</button>
+        </div>
+
+        <div class="work__cols">
+          <div class="reveal">
+            <p class="work__lead">Uma plataforma para quem estuda para concursos de polícia: banco de questões, simulados, cursos e aulas ao vivo, tudo vendido por PIX e cartão.</p>
+            <p class="work__stack mono">Rails 7 · PostgreSQL · Redis · ActionCable · GoodJob · Asaas</p>
+          </div>
+          <ul class="notes reveal">
+            <li><b>Questões</b><span>Mais de 30 mil, com filtro por banca, disciplina, assunto e ano.</span></li>
+            <li><b>Estudo</b><span>Simulados, cursos em vídeo, aulões ao vivo com chat e flashcards.</span></li>
+            <li><b>Evolução</b><span>Desempenho por período, ranking e cronômetro de estudo.</span></li>
+            <li><b>Venda</b><span>Planos, cursos e pacotes com checkout no Asaas.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALLTECH -->
+    <section class="work work--alltech" id="alltech">
+      <div class="container">
+        <div class="work__head reveal">
+          <span class="work__num mono">02</span>
+          <h2>ALLTECH</h2>
+          <span class="work__meta mono">Produto pessoal · 2026</span>
+        </div>
+
+        <div class="panel reveal" data-stage="alltech">
+          <figure class="macbook">
+            <div class="macbook__lid"><div class="macbook__screen">
+              <img class="shot is-active" src="assets/img/alltech-loja-desktop.webp" alt="Loja virtual ALLTECH" width="1920" height="1200">
+              <img class="shot" src="assets/img/alltech-catalogo-desktop.webp" alt="Catálogo de produtos" loading="lazy" width="1920" height="1200">
+              <img class="shot" src="assets/img/alltech-produtos-desktop.webp" alt="Gestão de produtos no painel" loading="lazy" width="1920" height="1200">
+              <img class="shot" src="assets/img/alltech-estoque-desktop.webp" alt="Visão geral do estoque" loading="lazy" width="1920" height="1200">
+            </div></div>
+            <div class="macbook__base"></div>
+          </figure>
+          <figure class="iphone">
+            <div class="iphone__body"><span class="iphone__island"></span>
+              <div class="iphone__screen">
+                <img class="shot is-active" src="assets/img/alltech-loja-mobile.webp" alt="Loja no celular" loading="lazy" width="700" height="1516">
+                <img class="shot" src="assets/img/alltech-catalogo-mobile.webp" alt="Catálogo no celular" loading="lazy" width="700" height="1516">
+                <img class="shot" src="assets/img/alltech-produtos-mobile.webp" alt="Painel de produtos no celular" loading="lazy" width="700" height="1516">
+                <img class="shot" src="assets/img/alltech-estoque-mobile.webp" alt="Painel de estoque no celular" loading="lazy" width="700" height="1516">
+              </div>
+            </div>
+          </figure>
+        </div>
+        <div class="tabs mono" data-tabs="alltech" role="tablist" aria-label="Telas do ALLTECH">
+          <button role="tab" class="is-active" aria-selected="true">Loja</button>
+          <button role="tab" aria-selected="false">Catálogo</button>
+          <button role="tab" aria-selected="false">Painel: produtos</button>
+          <button role="tab" aria-selected="false">Painel: estoque</button>
+        </div>
+
+        <div class="work__cols">
+          <div class="reveal">
+            <p class="work__lead">Uma loja de hardware com um ERP por trás. A vitrine vende; o painel cuida de estoque, orçamentos e kits de montagem.</p>
+            <p class="work__stack mono">Rails 8 · Hotwire · Tailwind · PostgreSQL · Solid Queue · Kamal</p>
+          </div>
+          <ul class="notes reveal">
+            <li><b>Loja</b><span>Catálogo com filtros, carrinho, frete calculado e checkout por PIX.</span></li>
+            <li><b>Estoque</b><span>Entradas e saídas, estoque mínimo e importação de notas fiscais em XML e CSV.</span></li>
+            <li><b>Orçamentos</b><span>Propostas para clientes, exportadas em PDF.</span></li>
+            <li><b>Kits</b><span>Combinações de produtos com regras de desconto.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Todos os <i>projetos</i></h2>
+          <p>Produtos pessoais, sistemas da Dunnas e da Prefeitura de Mossoró. Onde existe um site público, o nome leva até ele.</p>
+        </div>
+        <div class="bar mono reveal">
+          <div class="filters" id="filters" role="tablist" aria-label="Filtrar projetos"></div>
+          <label class="search"><input id="q" type="search" placeholder="Buscar projeto" aria-label="Buscar projetos"></label>
+        </div>
+        <ol class="plates" id="plates"></ol>
+        <p class="empty" id="empty" hidden>Nada encontrado para essa busca.</p>
+      </div>
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section class="section" id="tecnologias">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Minhas <i>tecnologias</i></h2>
+          <p>O que uso no dia a dia, e o que mais o projeto pedir.</p>
+        </div>
+        <div class="tech reveal">
+          <div><h3>Back-end</h3><ul><li>Ruby on Rails</li><li>Orientação a objetos</li><li>REST e RESTful</li><li>JSON</li></ul></div>
+          <div><h3>Dados e filas</h3><ul><li>PostgreSQL</li><li>MySQL</li><li>Redis</li><li>Sidekiq</li></ul></div>
+          <div><h3>Front-end</h3><ul><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul></div>
+          <div><h3>Processo e infraestrutura</h3><ul><li>Docker</li><li>Scrum</li><li class="more">…e o que o projeto pedir</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDES -->
+    <section class="section" id="redes">
+      <div class="container">
+        <div class="sec-head reveal">
+          <h2>Onde me <i>encontrar</i></h2>
+          <p>Redes sociais e contato direto.</p>
+        </div>
+        <ul class="social reveal" id="social"></ul>
+      </div>
+    </section>
+
+    <section class="contact container" id="contato">
+      <h2 class="reveal">Vamos construir <i>algo juntos?</i></h2>
+    </section>
+  </main>
+
+  <footer class="container foot mono">
+    <span>© <span id="year">2026</span> Giovanni Martins</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="site.config.js?v=19"></script>
+  <script src="assets/js/projects.js?v=19"></script>
+  <script src="assets/js/main.js?v=19"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+// Fonte única dos projetos do portfólio.
+// cat: pessoal | dunnas | prefeitura
+// img: arquivo em assets/img/projects/ · url: site público (opcional) · note: "ilustracao" quando a imagem não é print real
+// As descrições marcadas com (revisar) foram deduzidas pelo código/tela e podem ser ajustadas.
+window.PROJECTS = [
+  // ---------- Produtos pessoais ----------
+  { id: 'ctcon', name: 'CTCON Policial', cat: 'pessoal', year: 2026, img: 'ctcon', link: '#ctcon',
+    desc: 'Plataforma de estudos para concursos policiais: mais de 30 mil questões, simulados, cursos, aulões ao vivo com chat, flashcards e venda por PIX e cartão.',
+    stack: ['Rails 7', 'PostgreSQL', 'Redis', 'ActionCable', 'GoodJob'] },
+  { id: 'alltech', name: 'ALLTECH', cat: 'pessoal', year: 2026, img: 'alltech', link: '#alltech',
+    desc: 'Loja virtual de hardware com ERP: catálogo, carrinho, frete, checkout PIX, estoque, importação de notas fiscais, orçamentos em PDF e kits de montagem.',
+    stack: ['Rails 8', 'Hotwire', 'Tailwind', 'PostgreSQL', 'Kamal'] },
+
+  // ---------- Dunnas ----------
+  { id: 'svl', name: 'SVL Rastreamento', cat: 'dunnas', img: 'svl', url: 'https://sistema.svlrastreamento.com.br/usuarios/sign_in',
+    desc: 'Sistema web de proteção e rastreamento veicular, com acesso por login para clientes e operação. (revisar)',
+    stack: ['Rails', 'Hotwire', 'Bootstrap'] },
+  { id: 'softmedical', name: 'SoftMedical', cat: 'dunnas', img: 'softmedical', url: 'https://www.softmedical.com.br/autenticacao/entrar',
+    desc: 'Sistema de gestão hospitalar da DunnasSoft para a rotina de unidades de saúde. (revisar)',
+    stack: ['Rails', 'Hotwire', 'Bootstrap'] },
+
+  // ---------- Prefeitura de Mossoró ----------
+  { id: 'dom', name: 'Diário Oficial do Município', cat: 'prefeitura', img: 'dom', url: 'https://dom.mossoro.rn.gov.br/',
+    desc: 'Publicação das edições do Diário Oficial: atos, leis, decretos e portarias, com busca, agenda e preservação das assinaturas para validar a autenticidade.',
+    stack: ['Rails', 'PostgreSQL', 'PDF'] },
+  { id: 'concursos', name: 'Concursos Públicos', cat: 'prefeitura', img: 'concursos', url: 'https://concursos.mossoro.rn.gov.br/',
+    desc: 'Concursos e seletivos de ponta a ponta: inscrições online, isenção de taxa, recursos, avaliação, entrevistas e resultados em PDF para várias secretarias.',
+    stack: ['Rails 5', 'PostgreSQL', 'PDF'] },
+  { id: 'escola', name: 'Escola de Gestão Pública', cat: 'prefeitura', img: 'escola', url: 'https://escoladegestaopublica.mossoro.rn.gov.br/',
+    desc: 'Cursos para servidores com inscrição pública, presença por QR code e certificados autenticáveis. Painel administrativo com login via Keycloak.',
+    stack: ['Rails 7.1', 'Keycloak', 'QR Code'] },
+  { id: 'empregos', name: 'Painel de Empregos', cat: 'prefeitura', img: 'empregos', url: 'https://paineldeempregos.mossoro.rn.gov.br/',
+    desc: 'Portal de vagas: candidatos montam o currículo e se candidatam, empresas anunciam vagas e acompanham pelo painel.',
+    stack: ['Rails', 'PostgreSQL', 'Node'] },
+  { id: 'junina', name: 'Mossoró Cidade Junina', cat: 'prefeitura', img: 'junina', url: 'https://mossorocidadejunina.com.br/',
+    desc: 'Portal oficial do festival: atrações, programação, notícias, galerias de fotos e vídeos e formulários de inclusão, com painel de conteúdo.',
+    stack: ['Rails', 'PostgreSQL', 'Flickr', 'YouTube'] },
+  { id: 'saem', name: 'SAEM · Avaliação Educacional', cat: 'prefeitura', img: 'saem', url: 'https://saem.sme.mossoro.rn.gov.br/',
+    desc: 'Sistema de Avaliação Educacional de Mossoró: editais, inscrições, escolas, estudantes, provas e recursos, com trilha de auditoria.',
+    stack: ['Rails 7', 'PostgreSQL', 'Audited'] },
+  { id: 'smic', name: 'SMIC · Inscrições Culturais', cat: 'prefeitura', img: 'smic', url: 'https://smic.mossoro.rn.gov.br/usuarios/entrar',
+    desc: 'Sistema Municipal de Inscrições Culturais: editais, projetos, avaliação documental e de mérito, recursos e prestação de contas.',
+    stack: ['Rails', 'PostgreSQL', 'Docker'] },
+  { id: 'jovem', name: 'Jovem do Futuro', cat: 'prefeitura', img: 'jovem', url: 'https://jovemdofuturo.mossoro.rn.gov.br/',
+    desc: 'Portal do programa municipal para jovens da rede pública: informações, editais, inscrição e acompanhamento dos resultados. (revisar)',
+    stack: ['Rails', 'Bootstrap'] },
+  { id: 'plano', name: 'Plano Diretor', cat: 'prefeitura', img: 'plano', url: 'https://planodiretor.mossoro.rn.gov.br/mapa',
+    desc: 'Canal de participação pública do novo Plano Diretor: documentos, eventos, glossário, notícias, mapa colaborativo, propostas e comentários.',
+    stack: ['Rails 7', 'PostgreSQL'] },
+  { id: 'corrida', name: 'Corrida do Servidor', cat: 'prefeitura', img: 'corrida', url: 'https://corridadoservidor.mossoro.rn.gov.br/',
+    desc: 'Inscrição dos servidores na corrida, com painel para controle de entrega de kits, relatórios em XLSX e e-mails em segundo plano.',
+    stack: ['Rails 7', 'Sidekiq', 'Redis'] },
+  { id: 'credenciamentos', name: 'Credenciamentos (Mossoró Inclusão)', cat: 'prefeitura', img: 'credenciamentos', url: 'https://inclusao.mossoro.rn.gov.br/',
+    desc: 'Gerador de credenciamentos configuráveis para eventos: o formulário e as regras nascem no admin; o cidadão se inscreve e um servidor aprova ou reprova.',
+    stack: ['Rails', 'RSpec', 'Docker'] },
+  { id: 'plantonistas', name: 'Cadastro de Plantonistas', cat: 'prefeitura', img: 'plantonistas', url: 'https://plantonistas.mossoro.rn.gov.br/entrar',
+    desc: 'Gestão de plantões: plantonistas declaram disponibilidade por dia e turno e a administração monta os plantões por unidade e setor.',
+    stack: ['Rails 7.1', 'Devise', 'CanCanCan', 'FullCalendar'] },
+  { id: 'laudos', name: 'Laudos', cat: 'prefeitura', img: 'laudos',
+    desc: 'Emissão de laudos médicos com modelos configuráveis, perfis de médico e recepção e integração com PACS e RadCloud.',
+    stack: ['Rails 7', 'PostgreSQL', 'API'] },
+  { id: 'parecer', name: 'Auto Parecer', cat: 'prefeitura', img: 'auto-parecer',
+    desc: 'Automação de pareceres: o usuário envia um modelo .docx com variáveis, configura campos e condicionais e gera os documentos já preenchidos.',
+    stack: ['Rails 8', 'DOCX', 'PostgreSQL'] },
+  { id: 'keycloak', name: 'keycloak_rails', cat: 'prefeitura', img: 'keycloak', note: 'ilustracao',
+    desc: 'Gem Rails que autentica aplicações via Keycloak (OIDC): valida JWT com JWKS, renova tokens, checa client roles e isola a sessão por escopo.',
+    stack: ['Ruby', 'Rails Engine', 'JWT', 'RSpec'] }
+];
